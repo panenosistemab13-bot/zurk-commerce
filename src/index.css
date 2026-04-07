@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-zurk-purple: #2D0A4E;
+  --color-zurk-purple-dark: #1A0530;
+  --color-zurk-purple-light: #3D1266;
+  --color-zurk-gold: #D4AF37;
+  --color-zurk-gold-light: #F9E29C;
+  --color-zurk-gold-muted: rgba(212, 175, 55, 0.2);
+}
+
+@layer base {
+  body {
+    @apply bg-zurk-purple-dark text-white/90 font-sans antialiased;
+  }
+}
+
+.glass-panel {
+  @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl;
+}
+
+.gold-border {
+  @apply border border-zurk-gold/30;
+}
+
+.gold-text {
+  @apply text-zurk-gold;
+}
+
+.cta-gold {
+  @apply bg-zurk-gold text-zurk-purple-dark font-bold hover:bg-zurk-gold-light transition-all duration-300 shadow-lg shadow-zurk-gold/20;
+}
+
+.sidebar-item-active {
+  @apply bg-white/10 text-zurk-gold border-r-2 border-zurk-gold;
+}
